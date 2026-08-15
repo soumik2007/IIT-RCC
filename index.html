@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>IIT RCC</title>
+    <meta name="description" content="Discover the latest updates, stories, and technical deep dives from the IIT RCC community.">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&family=Outfit:wght@400;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <!-- Preload the heavy animated WebP for maximum performance -->
+    <link rel="preload" as="image" href="New hero.webp">
+</head>
+<body>
+    <!-- Preloader -->
+    <div id="loader" class="loader-container">
+        <div class="spinner"></div>
+    </div>
+
+    <!-- Navbar -->
+    <header class="navbar">
+        <a href="#home" class="logo">IIT <span>RCC</span></a>
+        <div class="hamburger">
+            <span class="bar"></span>
+            <span class="bar"></span>
+            <span class="bar"></span>
+        </div>
+        <div class="nav-menu">
+            <nav>
+                <ul class="nav-links">
+                    <li><a href="#articles">Articles</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </nav>
+            <button class="btn-primary-outline">Subscribe</button>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="video-container">
+            <!-- Using an animated WebP instead of a video for better performance -->
+            <img src="New hero.webp" alt="Hero Animation" class="hero-video" id="heroImage">
+            <!-- Glassmorphism overlay -->
+            <div class="overlay"></div>
+        </div>
+        
+        <div class="hero-content">
+            <h1 class="hero-title">Welcome to <span>IIT RCC</span></h1>
+            <p class="hero-subtitle">Insights, tech stories, and community updates straight from the source.</p>
+            <div class="hero-cta">
+                <a href="#articles" class="btn-primary">Explore Articles</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Placeholder for future sections -->
+    <section id="articles" style="height: 100vh; background: var(--color-bg-dark);"></section>
+
+    <script src="script.js"></script>
+</body>
+</html>
