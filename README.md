@@ -47,4 +47,4 @@ Then open `http://localhost:3000` in your browser.
 
 ## 👤 Author
 
-Practice project made by **Soumik De** ([@soumik2007](https://github.com/soumik2007)) — [soumik2007/IIT-RCC](https://github.com/soumik2007/IIT-RCC).
+Practice project made by **Soumik De** ([@soumik2007](https://github.com/soumik2007))
